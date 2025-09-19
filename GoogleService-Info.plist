@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyBHjBKncVsOO_iibCeD-FBP2OIfbwi_oxU</string>
+	<key>GCM_SENDER_ID</key>
+	<string>442833665097</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.DailyPulseApp</string>
+	<key>PROJECT_ID</key>
+	<string>dailypulseapp-2b80f</string>
+	<key>STORAGE_BUCKET</key>
+	<string>dailypulseapp-2b80f.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:442833665097:ios:0273d486c6634e3eeb1398</string>
+</dict>
+</plist>
